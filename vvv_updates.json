@@ -1,26 +1,23 @@
 {
+  "shop_url": "https://ko-fi.com/vanvevoi/shop",
   "asset_library_master": {
-    "version": "1.1.0",
-    "url": "https://github.com/XuanVan88/vvv-sketchup-updates/releases/download/v1.1.0/VVV_Asset_Library_Master_v1.1.0.rbz",
-    "sha256": "dan_ma_sha256_vao_day",
-    "notes": "Va an toan _VVV_Trash, kiem tra SHA-256 va tu khoi phuc doi ten."
+    "version": "1.1.1",
+    "url": "https://ko-fi.com/s/e8bf273faa",
+    "notes": "Synced UI with Tag & Split Master, fast cached thumbnails and persistent folder counts."
   },
   "tag_split_master": {
-    "version": "1.1.0",
-    "url": "",
-    "sha256": "",
-    "notes": ""
+    "version": "1.1.1",
+    "url": "https://ko-fi.com/s/4ebfbc506f",
+    "notes": "Synced left discipline rail, fixed Main Groups & Sub-Groups layout."
   },
   "asset_library_std": {
-    "version": "1.7.1",
-    "url": "",
-    "sha256": "",
-    "notes": ""
+    "version": "1.8.1",
+    "url": "https://ko-fi.com/s/1844b68afa",
+    "notes": "Balanced dark slate & muted moss green theme synced with Tag & Split."
   },
   "tag_split_std": {
-    "version": "2.5.6",
-    "url": "",
-    "sha256": "",
-    "notes": ""
+    "version": "2.6.1",
+    "url": "https://ko-fi.com/s/55c5be46a9",
+    "notes": "Pin/unpin directly on TREE button, balanced dark moss theme."
   }
 }
